@@ -1,16 +1,99 @@
-# React + Vite
+# ⚛️ Lista de Exercícios React — Props
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Conjunto de exercícios práticos focados no uso de props e componentização em React.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Sobre o Projeto
 
-## React Compiler
+Este projeto reúne exercícios desenvolvidos com React, com foco na utilização de **props para comunicação entre componentes**.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A aplicação é estruturada com múltiplos componentes reutilizáveis, onde os dados são passados dinamicamente através de props, permitindo maior organização e reutilização de código.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎓 Contexto Acadêmico
+
+Projeto desenvolvido na faculdade **Flamingo**, durante o curso de **Análise e Desenvolvimento de Sistemas (ADS)**, como parte da primeira lista de exercícios sobre **props em React**.
+
+---
+
+## ⚙️ Tecnologias Utilizadas
+
+* React
+* JavaScript (ES6+)
+* JSX
+
+---
+
+## 🧠 Conceitos Praticados
+
+Durante os exercícios, foram aplicados conceitos fundamentais como:
+
+* Criação de componentes reutilizáveis
+* Uso de props para envio de dados
+* Organização de código em múltiplos arquivos
+* Separação de responsabilidades
+* Renderização dinâmica de informações
+
+Props são fundamentais no React, pois permitem que componentes recebam dados externos de forma reutilizável e organizada, funcionando de maneira semelhante a parâmetros de funções. ([Kufunda][1])
+
+---
+
+## 🖥️ Estrutura do Projeto
+
+O projeto está organizado em múltiplos componentes, cada um com uma responsabilidade específica:
+
+* `Card.jsx` → Estrutura visual reutilizável
+* `Usuario.jsx` → Exibição de dados de usuário
+* `Status.jsx` → Representação de estados/informações
+* `Saudacao.jsx` → Mensagens dinâmicas
+* `Produtos.jsx` → Exibição de produtos
+* `Footer.jsx` → Rodapé da aplicação
+
+Essa separação facilita manutenção, escalabilidade e reutilização dos componentes.
+
+---
+
+## 🚀 Como Executar
+
+1. Clone o repositório:
+
+```id="d9x2kf"
+git clone https://github.com/Gabriel-H-Alves/lista01React-Props.git
+```
+
+2. Acesse a pasta do projeto:
+
+```id="s8k3mz"
+cd lista01React-Props
+```
+
+3. Instale as dependências:
+
+```id="q7p1xn"
+npm install
+```
+
+4. Execute o projeto:
+
+```id="w4n9lz"
+npm run dev
+```
+
+---
+
+## 👨‍💻 Autor
+
+**Gabriel Henrique Alves Rocha**
+
+* 💼 LinkedIn: https://www.linkedin.com/in/gabriel-henrique-a84429250/
+* 🐙 GitHub: https://github.com/Gabriel-H-Rocha
+
+---
+
+## 📄 Licença
+
+Projeto desenvolvido para fins acadêmicos.
+
+[1]: https://www.kufunda.net/publicdocs/Front%20End%20Com%20Vuejs%20Da%20Teoria%20a%20Pratica%20Sem%20Complicacoes%20%28Casa%20do%20Codigo%29.pdf?utm_source=chatgpt.com "110052"
